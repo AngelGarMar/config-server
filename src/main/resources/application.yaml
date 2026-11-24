@@ -1,0 +1,20 @@
+spring:
+  application:
+    name: config-server
+  cloud:
+    config:
+      server:
+        git:
+          uri: https://github.com/AngelGarMar/config-data.git
+          username: AngelGarMar
+          password: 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
+          force-pull: true
+          clone-on-start: true
+          default-label: main
+server:
+  port: 8888
+management:
+  endpoints:
+    web:
+      exposure:
+        include: "health"
